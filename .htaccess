@@ -1,0 +1,28 @@
+# Redirections et page 404 — généré automatiquement
+ErrorDocument 404 /404.html
+
+RedirectMatch 301 ^/degustation-vins/eric-sage-fiefs-vendeens/?$ /degustation-vins/vin-loire/eric-sage-fiefs-vendeens/
+RedirectMatch 301 ^/degustation-vins/foire-aux-vins-twil-2017/?$ /pendant-ce-temps-la/foire-aux-vins-twil-2017/
+RedirectMatch 301 ^/degustation-vins/lathuiliere-gravallon-villie-morgon/?$ /degustation-vins/vin-beaujolais/lathuiliere-gravallon-villie-morgon/
+RedirectMatch 301 ^/degustation-vins/spatburgunder-vin-allemand/?$ /degustation-vins/vins-du-monde/spatburgunder-vin-allemand/
+RedirectMatch 301 ^/degustation-vins/vin-cotes-rhone/domaine-de-blaque-produit-vins-dequerre/?$ /portraits/domaine-de-blaque-produit-vins-dequerre/
+RedirectMatch 301 ^/degustation-vins/vin-du-sud-ouest/appellation-saint-mont-caves-piemont/?$ /degustation-vins/appellation-saint-mont-caves-piemont/
+RedirectMatch 301 ^/degustation-vins/vin-du-sud-ouest/domaine-horgelus/?$ /degustation-vins/domaine-horgelus/
+RedirectMatch 301 ^/degustation-vins/vin-languedoc-roussillon/5-a-7-chez-mon-caviste/?$ /bars-vins-paris/5-a-7-chez-mon-caviste/
+RedirectMatch 301 ^/degustation-vins/vin-loire/cepage-sauvignon-alliance-loire/?$ /pendant-ce-temps-la/cepage-sauvignon-alliance-loire/
+RedirectMatch 301 ^/degustation-vins/vin-loire/domaine-stephane-orieux/?$ /portraits/domaine-stephane-orieux/
+RedirectMatch 301 ^/degustation-vins/vins-du-monde/week-end-a-rome-bonnes-adresses/?$ /bars-vins-paris/week-end-a-rome-bonnes-adresses/
+RedirectMatch 301 ^/les-articles-petit-vin/page/2/?$ /les-articles-petit-vin/
+RedirectMatch 301 ^/les-caves/saint-emilion-bordeaux/?$ /degustation-vins/vin-bordeaux/saint-emilion-bordeaux/
+RedirectMatch 301 ^/pendant-ce-temps-la/unsommelierdansmoncanap/?$ /degustation-vins/vin-cotes-rhone/unsommelierdansmoncanap/
+RedirectMatch 301 ^/portraits/aoc-valencay-domaine-sinson/?$ /degustation-vins/vin-loire/aoc-valencay-domaine-sinson/
+RedirectMatch 301 ^/portraits/appellation-aoc-sancerre-loire/?$ /degustation-vins/vin-loire/appellation-aoc-sancerre-loire/
+RedirectMatch 301 ^/portraits/chateau-gaston-rena-cru-haut-medoc/?$ /degustation-vins/vin-bordeaux/chateau-gaston-rena-cru-haut-medoc/
+RedirectMatch 301 ^/portraits/chavignol-sancerre-famille-bourgeois/?$ /degustation-vins/vin-loire/chavignol-sancerre-famille-bourgeois/
+RedirectMatch 301 ^/portraits/costieres-de-nimes/?$ /les-caves/costieres-de-nimes/
+RedirectMatch 301 ^/portraits/domaine-chalmeau-bourgogne-chitry/?$ /degustation-vins/vin-bourgogne/domaine-chalmeau-bourgogne-chitry/
+RedirectMatch 301 ^/portraits/domaine-de-la-roche-bleue-jasnieres/?$ /degustation-vins/vin-loire/domaine-de-la-roche-bleue-jasnieres/
+RedirectMatch 301 ^/portraits/domaine-delesvaux-coteaux-du-layon/?$ /degustation-vins/vin-loire/domaine-delesvaux-coteaux-du-layon/
+RedirectMatch 301 ^/portraits/la-cote-de-beaune/?$ /degustation-vins/vin-bourgogne/la-cote-de-beaune/
+RedirectMatch 301 ^/portraits/saint-emilion-bordeaux/?$ /degustation-vins/vin-bordeaux/saint-emilion-bordeaux/
+RedirectMatch 301 ^/qui-leut-cru-prejuges-vin/vins-dalsace/?$ /degustation-vins/vin-alsace/vins-dalsace/
